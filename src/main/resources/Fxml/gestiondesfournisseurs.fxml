@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane prefHeight="700.0" prefWidth="900.0" style="-fx-background-color: linear-gradient(to bottom right, #e8f0fe, #fbe4f0);" xmlns="http://javafx.com/javafx/23.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.isimm.stock.controller.gestiondesfournisseurscontroller">
+
+   <children>
+
+      <!-- Titre -->
+      <Label alignment="CENTER" layoutX="270.0" layoutY="34.0" prefHeight="46.0" prefWidth="378.0" text="Gestion des Fournisseurs" textFill="#6c63ff">
+         <font>
+            <Font name="Segoe UI Bold" size="30.0" />
+         </font>
+      </Label>
+      <ImageView fitHeight="50.0" fitWidth="50.0" layoutX="220.0" layoutY="34.0" pickOnBounds="true" preserveRatio="true">
+         <image>
+            <Image url="@../images/fournisseurs.png" />
+         </image>
+      </ImageView>
+
+      <!-- Recherche -->
+      <TextField fx:id="rechercheField" layoutX="34.0" layoutY="96.0" prefHeight="36.0" prefWidth="357.0" promptText="Rechercher..." style="-fx-background-radius: 10; -fx-border-color: #d1d1e0; -fx-border-radius: 10;" />
+      <ImageView fx:id="rech" fitHeight="26.0" fitWidth="26.0" layoutX="400.0" layoutY="99.0" onMouseClicked="#rech" pickOnBounds="true" preserveRatio="true">
+         <image>
+            <Image url="@../images/recherche.png" />
+         </image>
+      </ImageView>
+
+      <!-- Table des fournisseurs -->
+      <TableView fx:id="fournisseursTable" layoutX="9.0" layoutY="151.0" prefHeight="519.0" prefWidth="695.0" style="-fx-background-radius: 10; -fx-border-radius: 10; -fx-background-color: #ffffff;">
+         <columns>
+            <TableColumn fx:id="idFournisseurColumn" prefWidth="100.0" text="ID" />
+            <TableColumn fx:id="nomColumn" prefWidth="130.0" text="Nom" />
+            <TableColumn fx:id="adresseColumn" prefWidth="150.0" text="Adresse" />
+            <TableColumn fx:id="telephoneColumn" prefWidth="140.0" text="Téléphone" />
+            <TableColumn fx:id="emailColumn" prefWidth="150.0" text="Email" />
+         </columns>
+      </TableView>
+
+      <!-- Boutons -->
+      <Button fx:id="ajout" layoutX="722.0" layoutY="213.0" onMouseClicked="#ajout" prefHeight="46.0" prefWidth="163.0" style="-fx-background-color: #e6f4ea; -fx-background-radius: 10; -fx-text-fill: #4caf50;" text="Ajouter un fournisseur">
+         <font>
+            <Font name="Segoe UI Semibold" size="14.0" />
+         </font>
+      </Button>
+
+      <Button fx:id="retour" layoutX="722.0" layoutY="280.0" onMouseClicked="#retour" prefHeight="36.0" prefWidth="163.0" style="-fx-background-color: #e3f2fd; -fx-background-radius: 10; -fx-text-fill: #2196f3;" text="Retour">
+         <font>
+            <Font name="Segoe UI Semibold" size="14.0" />
+         </font>
+      </Button>
+
+   </children>
+</AnchorPane>

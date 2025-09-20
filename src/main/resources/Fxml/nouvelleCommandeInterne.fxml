@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<VBox spacing="15" style="-fx-background-color: #f5f7fa;" xmlns="http://javafx.com/javafx/8.0.171" xmlns:fx="http://javafx.com/fxml/1"
+      fx:controller="com.isimm.stock.controller.NouvelleCommandeInterneController">
+
+    <padding>
+        <Insets top="15" right="15" bottom="15" left="15"/>
+    </padding>
+
+    <!-- Header -->
+    <HBox alignment="CENTER_LEFT" spacing="15" style="-fx-background-color: #ffffff; -fx-padding: 12; -fx-background-radius: 5;">
+        <Label text="Nouvelle Commande Interne" style="-fx-font-size: 20px; -fx-font-weight: bold; -fx-text-fill: #2c3e50;"/>
+    </HBox>
+
+    <!-- Form Fields -->
+    <GridPane hgap="15" vgap="10" style="-fx-background-color: #ffffff; -fx-padding: 15; -fx-background-radius: 5;">
+        <columnConstraints>
+            <ColumnConstraints hgrow="NEVER" minWidth="150"/>
+            <ColumnConstraints hgrow="ALWAYS" minWidth="300"/>
+        </columnConstraints>
+
+        <Label text="Service demandeur:" style="-fx-font-weight: bold; -fx-text-fill: #2c3e50;" GridPane.rowIndex="0" GridPane.columnIndex="0"/>
+        <ComboBox fx:id="serviceCombo" style="-fx-background-radius: 4;" GridPane.rowIndex="0" GridPane.columnIndex="1"/>
+
+        <Label text="Notes:" style="-fx-font-weight: bold; -fx-text-fill: #2c3e50;" GridPane.rowIndex="1" GridPane.columnIndex="0"/>
+        <TextArea fx:id="notesArea" prefRowCount="3" style="-fx-background-radius: 4;" GridPane.rowIndex="1" GridPane.columnIndex="1"/>
+    </GridPane>
+
+    <!-- Add Article Section -->
+    <HBox alignment="CENTER_LEFT" spacing="15" style="-fx-background-color: #ffffff; -fx-padding: 12; -fx-background-radius: 5;">
+        <Button text="Ajouter Article" onAction="#ajouterArticle" style="-fx-background-color: #2ecc71; -fx-text-fill: white; -fx-font-weight: bold; -fx-background-radius: 4; -fx-padding: 5 15;"/>
+        <Label fx:id="totalLabel" text="0 articles" style="-fx-font-weight: bold; -fx-text-fill: #2c3e50;"/>
+    </HBox>
+
+    <!-- Articles Table -->
+    <TableView fx:id="articlesTable" style="-fx-background-color: transparent; -fx-border-color: #dfe6e9; -fx-border-radius: 5;">
+        <columns>
+            <TableColumn fx:id="articleCol" text="Article" prefWidth="200" style="-fx-alignment: CENTER_LEFT;"/>
+            <TableColumn fx:id="quantiteCol" text="Quantité" prefWidth="100" style="-fx-alignment: CENTER;"/>
+            <TableColumn fx:id="actionsCol" text="Actions" prefWidth="100" style="-fx-alignment: CENTER;"/>
+        </columns>
+    </TableView>
+
+    <!-- Action Buttons -->
+    <HBox alignment="CENTER_RIGHT" spacing="15" style="-fx-background-color: #ffffff; -fx-padding: 12; -fx-background-radius: 5;">
+        <Button text="Enregistrer" onAction="#enregistrerCommande" style="-fx-background-color: #3498db; -fx-text-fill: white; -fx-font-weight: bold; -fx-background-radius: 4; -fx-padding: 8 20;"/>
+        <Button text="Annuler" onAction="#annuler" style="-fx-background-color: #95a5a6; -fx-text-fill: white; -fx-background-radius: 4; -fx-padding: 8 20;"/>
+    </HBox>
+</VBox>

@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="700.0" prefWidth="900.0" style="-fx-background-color: linear-gradient(to bottom right, #e8f0fe, #fbe4f0);" xmlns="http://javafx.com/javafx/23.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.isimm.stock.controller.gestiondesservicescontroller">
+
+    <children>
+
+        <!-- Recherche -->
+        <TextField fx:id="rechercheField" layoutX="26.0" layoutY="117.0" prefHeight="32.0" prefWidth="620.0" promptText="Rechercher..." style="-fx-background-radius: 10; -fx-border-color: #d1d1e0; -fx-border-radius: 10;" />
+        <ImageView fx:id="rech" fitHeight="32.0" fitWidth="32.0" layoutX="665.0" layoutY="119.0" onMouseClicked="#rech" pickOnBounds="true" preserveRatio="true">
+            <image>
+                <Image url="@../images/recherche.png" />
+            </image>
+        </ImageView>
+
+        <!-- Titre -->
+        <Label alignment="CENTER" layoutX="307.0" layoutY="41.0" prefHeight="54.0" prefWidth="254.0" text="Gestion des Services">
+            <font>
+                <Font name="Segoe UI Bold" size="26.0" />
+            </font>
+        </Label>
+
+        <!-- Liste des Services -->
+        <Label layoutX="19.0" layoutY="153.0" prefHeight="38.0" prefWidth="254.0" text="Liste des Services:">
+            <font>
+                <Font name="Segoe UI Semibold" size="15.0" />
+            </font>
+        </Label>
+
+        <!-- Table des Services -->
+        <TableView fx:id="servicesTable" layoutX="26.0" layoutY="198.0" prefHeight="486.0" prefWidth="697.0" style="-fx-background-radius: 10; -fx-border-radius: 10; -fx-background-color: #ffffff;">
+            <columns>
+                <TableColumn fx:id="idServiceColumn" prefWidth="106.4000186920166" text="IDservice" />
+                <TableColumn fx:id="nomColumn" prefWidth="107.99996948242188" text="Nom" />
+                <TableColumn fx:id="typeColumn" prefWidth="98.39996337890625" text="Type" />
+                <TableColumn fx:id="responsableColumn" prefWidth="133.60003662109375" text="Responsable" />
+                <TableColumn fx:id="telephoneColumn" prefWidth="105.6" text="Telephone" />
+                <TableColumn fx:id="emailColumn" prefWidth="129.60000000000002" text="Email" />
+            </columns>
+        </TableView>
+
+        <!-- Boutons -->
+        <Button fx:id="ajout" layoutX="728.0" layoutY="304.0" mnemonicParsing="false" onMouseClicked="#ajout" prefHeight="32.0" prefWidth="146.0" style="-fx-background-color: #e6f4ea; -fx-background-radius: 10; -fx-text-fill: #4caf50;" text="Ajouter un Service">
+            <font>
+                <Font name="Segoe UI Semibold" size="14.0" />
+            </font>
+        </Button>
+
+        <Button fx:id="retour" layoutX="731.0" layoutY="357.0" mnemonicParsing="false" onMouseClicked="#retour" prefHeight="32.0" prefWidth="146.0" style="-fx-background-color: #f2f2f2; -fx-background-radius: 10; -fx-text-fill: #4caf50;" text="Retour">
+            <font>
+                <Font name="Segoe UI Semibold" size="14.0" />
+            </font>
+        </Button>
+
+    </children>
+</AnchorPane>

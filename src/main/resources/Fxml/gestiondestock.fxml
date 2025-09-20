@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.effect.DropShadow?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane prefHeight="500.0" prefWidth="600.0" style="-fx-background-color: white;" xmlns="http://javafx.com/javafx/23.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.isimm.stock.controller.gestiondestockcontroller">
+   <children>
+
+      <!-- Titre -->
+      <Label layoutX="160.0" layoutY="30.0" prefHeight="50.0" prefWidth="400.0" text="GESTION DE STOCK" textFill="#374785">
+         <font>
+            <Font name="Segoe UI Semibold" size="32.0" />
+         </font>
+         <effect>
+            <DropShadow color="#c0c0c0" offsetX="2" offsetY="2" radius="2" />
+         </effect>
+      </Label>
+
+      <!-- Icône Stock -->
+      <ImageView fitHeight="40.0" fitWidth="40.0" layoutX="106.0" layoutY="35.0" pickOnBounds="true" preserveRatio="true">
+         <image>
+            <Image url="@../images/stockage.png" />
+         </image>
+      </ImageView>
+
+      <!-- Boutons -->
+      <!-- Pour éviter la répétition, on va styliser tous les boutons pareil -->
+      <Button fx:id="article" layoutX="160.0" layoutY="95.0" onMouseClicked="#article" prefHeight="40.0" prefWidth="280.0" style="-fx-background-color: linear-gradient(to right, #6a11cb, #2575fc); -fx-text-fill: white; -fx-font-size: 15px; -fx-background-radius: 20; -fx-effect: dropshadow(three-pass-box, rgba(0,0,0,0.2), 5, 0, 2, 2);" text="📦  Gérer les Articles" />
+
+      <Button fx:id="locaux" layoutX="160.0" layoutY="145.0" onMouseClicked="#local" prefHeight="40.0" prefWidth="280.0" style="-fx-background-color: linear-gradient(to right, #6a11cb, #2575fc); -fx-text-fill: white; -fx-font-size: 15px; -fx-background-radius: 20;" text="🏢  Gérer les Locaux" />
+
+      <Button fx:id="fournisseurs" layoutX="160.0" layoutY="195.0" onMouseClicked="#fournisseur" prefHeight="40.0" prefWidth="280.0" style="-fx-background-color: linear-gradient(to right, #6a11cb, #2575fc); -fx-text-fill: white; -fx-font-size: 15px; -fx-background-radius: 20;" text="👥  Gérer les Fournisseurs" />
+
+      <Button fx:id="services" layoutX="160.0" layoutY="245.0" onMouseClicked="#services" prefHeight="40.0" prefWidth="280.0" style="-fx-background-color: linear-gradient(to right, #6a11cb, #2575fc); -fx-text-fill: white; -fx-font-size: 15px; -fx-background-radius: 20;" text="🛠 Gérer les Services" />
+
+      <Button fx:id="commandeexterne" layoutX="160.0" layoutY="295.0" onMouseClicked="#commandeexterne" prefHeight="40.0" prefWidth="280.0" style="-fx-background-color: linear-gradient(to right, #6a11cb, #2575fc); -fx-text-fill: white; -fx-font-size: 15px; -fx-background-radius: 20;" text="📦  Commandes Externes" />
+
+      <Button fx:id="commandeinterne" layoutX="160.0" layoutY="345.0" onMouseClicked="#commandeinterne" prefHeight="40.0" prefWidth="280.0" style="-fx-background-color: linear-gradient(to right, #6a11cb, #2575fc); -fx-text-fill: white; -fx-font-size: 15px; -fx-background-radius: 20;" text="📦  Commandes Internes" />
+
+      <Button fx:id="statistique" layoutX="160.0" layoutY="395.0" onMouseClicked="#statistique" prefHeight="40.0" prefWidth="280.0" style="-fx-background-color: linear-gradient(to right, #6a11cb, #2575fc); -fx-text-fill: white; -fx-font-size: 15px; -fx-background-radius: 20;" text="📊  Statistiques" />
+
+      <Button fx:id="inventaire" layoutX="160.0" layoutY="445.0" onMouseClicked="#inventaire" prefHeight="40.0" prefWidth="280.0" style="-fx-background-color: linear-gradient(to right, #6a11cb, #2575fc); -fx-text-fill: white; -fx-font-size: 15px; -fx-background-radius: 20;" text="📝  Inventaire" />
+
+      <!-- Bouton de fermeture -->
+      <ImageView fx:id="close" fitHeight="25.0" fitWidth="25.0" layoutX="560.0" layoutY="15.0" onMouseClicked="#close" opacity="0.5" pickOnBounds="true" preserveRatio="true">
+         <image>
+            <Image url="@../images/traverser.png" />
+         </image>
+      </ImageView>
+
+   </children>
+</AnchorPane>

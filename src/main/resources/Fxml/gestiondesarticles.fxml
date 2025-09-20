@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.image.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane prefHeight="700.0" prefWidth="900.0"
+            style="-fx-background-color: linear-gradient(to bottom right, #e8f0fe, #fbe4f0);"
+            xmlns="http://javafx.com/javafx/23.0.1"
+            xmlns:fx="http://javafx.com/fxml/1"
+            fx:controller="com.isimm.stock.controller.gestiondesarticlescontroller">
+
+    <children>
+
+        <!-- Titre -->
+        <Label layoutX="293.0" layoutY="34.0" prefHeight="46.0" prefWidth="309.0"
+               text="Gestion des Articles" textFill="#6c63ff" alignment="CENTER">
+            <font>
+                <Font name="Segoe UI Bold" size="30.0" />
+            </font>
+        </Label>
+        <ImageView fitHeight="50.0" fitWidth="50.0" layoutX="245.0" layoutY="34.0" pickOnBounds="true" preserveRatio="true">
+            <image>
+                <Image url="@../images/ajouter-au-panier.png" />
+            </image>
+        </ImageView>
+
+        <!-- Recherche et filtres -->
+        <TextField fx:id="rechercheField" layoutX="34.0" layoutY="96.0"
+                   prefHeight="36.0" prefWidth="357.0" promptText="Rechercher..."
+                   style="-fx-background-radius: 10; -fx-border-color: #d1d1e0; -fx-border-radius: 10;" />
+        <ImageView fx:id="rech" fitHeight="26.0" fitWidth="26.0" layoutX="400.0" layoutY="99.0"
+                   onMouseClicked="#rech" pickOnBounds="true" preserveRatio="true">
+            <image>
+                <Image url="@../images/recherche.png" />
+            </image>
+        </ImageView>
+
+        <ComboBox fx:id="typeCombo" layoutX="456.0" layoutY="96.0" prefHeight="36.0" prefWidth="141.0"
+                  promptText="Statut"
+                  style="-fx-background-radius: 10; -fx-border-color: #d1d1e0; -fx-border-radius: 10;" />
+        <CheckBox fx:id="critiquesCheck" layoutX="630.0" layoutY="96.0"
+                  prefHeight="36.0" prefWidth="160.0" text="Articles Critiques"
+                  textFill="#333">
+            <font>
+                <Font name="Segoe UI Semibold" size="14.0" />
+            </font>
+        </CheckBox>
+
+        <!-- Table des articles -->
+        <TableView fx:id="articlesTable" layoutX="34.0" layoutY="150.0"
+                   prefHeight="520.0" prefWidth="670.0"
+                   style="-fx-background-radius: 10; -fx-border-radius: 10; -fx-background-color: #ffffff;">
+            <columns>
+                <TableColumn fx:id="idColumn" prefWidth="75.0" text="Article Id" />
+                <TableColumn fx:id="referenceColumn" prefWidth="106.0" text="Référence" />
+                <TableColumn fx:id="designationColumn" prefWidth="94.0" text="Désignation" />
+                <TableColumn fx:id="typeColumn" prefWidth="88.0" text="Type" />
+                <TableColumn fx:id="quantiteColumn" prefWidth="82.0" text="Quantité" />
+                <TableColumn fx:id="stockMinColumn" prefWidth="93.0" text="Stock Min" />
+                <TableColumn fx:id="statutColumn" prefWidth="83.0" text="Statut" />
+                <TableColumn fx:id="expirationColumn" prefWidth="88.0" text="Expiration" />
+            </columns>
+        </TableView>
+
+        <!-- Boutons -->
+        <Button fx:id="effacerFiltres" layoutX="731.0" layoutY="172.0"
+                prefHeight="32.0" prefWidth="154.0" onMouseClicked="#effacerFiltres"
+                text="Effacer les filtres"
+                style="-fx-background-color: #fcefee; -fx-background-radius: 10; -fx-text-fill: #ec46d6;">
+            <font>
+                <Font name="Segoe UI Semibold" size="14.0" />
+            </font>
+        </Button>
+
+        <Button fx:id="ajout" layoutX="731.0" layoutY="227.0"
+                prefHeight="32.0" prefWidth="154.0" onMouseClicked="#ajout"
+                text="Ajouter un article"
+                style="-fx-background-color: #e6f4ea; -fx-background-radius: 10; -fx-text-fill: #4caf50;">
+            <font>
+                <Font name="Segoe UI Semibold" size="14.0" />
+            </font>
+        </Button>
+
+        <Button fx:id="retour" layoutX="731.0" layoutY="280.0"
+                prefHeight="32.0" prefWidth="154.0" onMouseClicked="#retour"
+                text="Retour"
+                style="-fx-background-color: #e3f2fd; -fx-background-radius: 10; -fx-text-fill: #2196f3;">
+            <font>
+                <Font name="Segoe UI Semibold" size="14.0" />
+            </font>
+        </Button>
+
+    </children>
+</AnchorPane>

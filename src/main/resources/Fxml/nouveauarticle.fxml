@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane prefHeight="500.0" prefWidth="600.0" style="-fx-background-color: #f9f9f9;" xmlns="http://javafx.com/javafx/23.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.isimm.stock.controller.ajoutarticleController">
+   <children>
+
+      <Label layoutX="218.0" layoutY="52.0" prefHeight="40.0" prefWidth="204.0" text="Nouveau Article" textFill="#4a148c">
+         <font>
+            <Font name="Segoe UI Semibold" size="26.0" />
+         </font>
+      </Label>
+
+      <ImageView fitHeight="40.0" fitWidth="50.0" layoutX="170.0" layoutY="50.0" pickOnBounds="true" preserveRatio="true">
+         <image>
+            <Image url="@../images/sac-de-courses.png" />
+         </image>
+      </ImageView>
+
+      <!-- Étiquettes -->
+      <Label layoutX="30.0" layoutY="120.0" text="Désignation:" textFill="#1976d2">
+         <font><Font name="Segoe UI Semibold" size="13.0"/></font>
+      </Label>
+      <Label layoutX="30.0" layoutY="156.0" text="Référence:" textFill="#1976d2">
+         <font><Font name="Segoe UI Semibold" size="13.0"/></font>
+      </Label>
+      <Label layoutX="30.0" layoutY="192.0" text="Type:" textFill="#1976d2">
+         <font><Font name="Segoe UI Semibold" size="13.0"/></font>
+      </Label>
+      <Label layoutX="30.0" layoutY="228.0" text="Stock Actuel:" textFill="#1976d2">
+         <font><Font name="Segoe UI Semibold" size="13.0"/></font>
+      </Label>
+      <Label layoutX="30.0" layoutY="264.0" text="Stock Minimal:" textFill="#1976d2">
+         <font><Font name="Segoe UI Semibold" size="13.0"/></font>
+      </Label>
+      <Label layoutX="30.0" layoutY="300.0" text="Date d'expiration:" textFill="#1976d2">
+         <font><Font name="Segoe UI Semibold" size="13.0"/></font>
+      </Label>
+      <Label layoutX="30.0" layoutY="336.0" text="Etat:" textFill="#1976d2">
+         <font><Font name="Segoe UI Semibold" size="13.0"/></font>
+      </Label>
+
+      <!-- Champs -->
+      <TextField fx:id="des" layoutX="160.0" layoutY="118.0" prefHeight="28.0" prefWidth="400.0" />
+      <TextField fx:id="ref" layoutX="160.0" layoutY="154.0" prefHeight="28.0" prefWidth="400.0" />
+      <ComboBox fx:id="type" layoutX="160.0" layoutY="190.0" prefHeight="28.0" prefWidth="400.0" promptText="Consommable" />
+      <TextField fx:id="stock" layoutX="160.0" layoutY="226.0" prefHeight="28.0" prefWidth="400.0" />
+      <TextField fx:id="stockmin" layoutX="160.0" layoutY="262.0" prefHeight="28.0" prefWidth="400.0" />
+      <DatePicker fx:id="date" layoutX="160.0" layoutY="298.0" prefHeight="28.0" prefWidth="400.0" />
+      <ComboBox fx:id="etat" layoutX="160.0" layoutY="334.0" prefHeight="28.0" prefWidth="400.0" promptText="Normal" />
+
+      <!-- Boutons -->
+      <Button fx:id="btannuler" layoutX="160.0" layoutY="385.0" mnemonicParsing="false" onMouseClicked="#annuler" prefHeight="32.0" prefWidth="150.0"
+              style="-fx-background-color: #fce4ec; -fx-background-radius: 8; -fx-border-color: #ec407a; -fx-border-radius: 8;"
+              text="Annuler" textFill="#ec407a">
+         <font><Font name="Segoe UI" size="12.0"/></font>
+      </Button>
+
+      <Button fx:id="btajouter" layoutX="410.0" layoutY="385.0" mnemonicParsing="false" onAction="#ajouterArticle" prefHeight="32.0" prefWidth="150.0"
+              style="-fx-background-color: #e3f2fd; -fx-background-radius: 8; -fx-border-color: #42a5f5; -fx-border-radius: 8;"
+              text="Ajouter" textFill="#42a5f5">
+         <font><Font name="Segoe UI Semibold" size="12.0"/></font>
+      </Button>
+
+   </children>
+</AnchorPane>

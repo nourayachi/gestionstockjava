@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Font?>
+<AnchorPane prefHeight="700.0" prefWidth="900.0" style="-fx-background-color: linear-gradient(to bottom right, #e0f7fa, #ffe6f0);" xmlns="http://javafx.com/javafx/23.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.isimm.stock.controller.detailarticlecontroller">
+   <children>
+      <!-- Titre -->
+      <Label layoutX="321.0" layoutY="14.0" prefHeight="40.0" prefWidth="250.0" text="Détail de l'Article" textFill="#2c3e50">
+         <font>
+            <Font name="Tahoma Bold" size="22.0" />
+         </font>
+      </Label>
+      <ImageView fitHeight="40.0" fitWidth="37.0" layoutX="276.0" layoutY="15.0" pickOnBounds="true" preserveRatio="true">
+         <image>
+            <Image url="@../images/chercher.png" />
+         </image>
+      </ImageView>
+
+      <!-- Libellés -->
+      <Label layoutX="14.0" layoutY="65.0" text="Désignation:" textFill="#2c3e50"><font><Font name="System Bold" size="14.0"/></font></Label>
+      <Label layoutX="14.0" layoutY="98.0" text="Référence:" textFill="#2c3e50"><font><Font name="System Bold" size="14.0"/></font></Label>
+      <Label layoutX="14.0" layoutY="136.0" text="Type:" textFill="#2c3e50"><font><Font name="System Bold" size="14.0"/></font></Label>
+      <Label layoutX="14.0" layoutY="176.0" text="Stock Actuel:" textFill="#2c3e50"><font><Font name="System Bold" size="14.0"/></font></Label>
+      <Label layoutX="14.0" layoutY="216.0" text="Stock Minimal:" textFill="#2c3e50"><font><Font name="System Bold" size="14.0"/></font></Label>
+      <Label layoutX="14.0" layoutY="256.0" text="Date d'expiration:" textFill="#2c3e50"><font><Font name="System Bold" size="14.0"/></font></Label>
+      <Label layoutX="14.0" layoutY="296.0" text="État:" textFill="#2c3e50"><font><Font name="System Bold" size="14.0"/></font></Label>
+
+      <!-- Valeurs dynamiques -->
+      <Label fx:id="des" layoutX="165.0" layoutY="72.0" prefHeight="26.0" prefWidth="374.0" textFill="#34495e"/>
+      <Label fx:id="ref" layoutX="165.0" layoutY="105.0" prefHeight="26.0" prefWidth="374.0" textFill="#34495e"/>
+      <Label fx:id="type" layoutX="165.0" layoutY="143.0" prefHeight="26.0" prefWidth="374.0" textFill="#34495e"/>
+      <Label fx:id="stock" layoutX="165.0" layoutY="183.0" prefHeight="26.0" prefWidth="374.0" textFill="#34495e"/>
+      <Label fx:id="stockmin" layoutX="165.0" layoutY="223.0" prefHeight="26.0" prefWidth="374.0" textFill="#34495e"/>
+      <Label fx:id="date" layoutX="165.0" layoutY="263.0" prefHeight="26.0" prefWidth="374.0" textFill="#34495e"/>
+      <Label fx:id="etat" layoutX="165.0" layoutY="303.0" prefHeight="26.0" prefWidth="374.0" textFill="#34495e"/>
+
+      <!-- Boutons stylisés -->
+      <Button fx:id="btmodifier" layoutX="730.0" layoutY="143.0" onMouseClicked="#modifier" prefHeight="28.0" prefWidth="130.0"
+              style="-fx-background-color: #4a90e2; -fx-background-radius: 6; -fx-text-fill: white; -fx-font-weight: bold; -fx-effect: dropshadow(three-pass-box, rgba(0,0,0,0.1), 5, 0.0, 0, 1);" text="Modifier">
+         <font><Font name="System Bold" size="13.0"/></font>
+      </Button>
+      <Button layoutX="730.0" layoutY="183.0" onMouseClicked="#ouvrirFenetreAffectation" prefHeight="28.0" prefWidth="130.0"
+              style="-fx-background-color: #4a90e2; -fx-background-radius: 6; -fx-text-fill: white; -fx-font-weight: bold; -fx-effect: dropshadow(three-pass-box, rgba(0,0,0,0.1), 5, 0.0, 0, 1);" text="Affecter Local">
+         <font><Font name="System Bold" size="13.0"/></font>
+      </Button>
+      <Button fx:id="bteffacer" layoutX="730.0" layoutY="223.0" onMouseClicked="#effacer" prefHeight="28.0" prefWidth="130.0"
+              style="-fx-background-color: #e74c3c; -fx-background-radius: 6; -fx-text-fill: white; -fx-font-weight: bold; -fx-effect: dropshadow(three-pass-box, rgba(0,0,0,0.1), 5, 0.0, 0, 1);" text="Effacer">
+         <font><Font name="System Bold" size="13.0"/></font>
+      </Button>
+      <Button fx:id="btretour" layoutX="730.0" layoutY="263.0" onMouseClicked="#retour" prefHeight="28.0" prefWidth="130.0"
+              style="-fx-background-color: #95a5a6; -fx-background-radius: 6; -fx-text-fill: white; -fx-font-weight: bold;" text="Retour">
+         <font><Font name="System Bold" size="13.0"/></font>
+      </Button>
+
+      <!-- Titre section table -->
+      <Label layoutX="24.0" layoutY="358.0" prefHeight="51.0" prefWidth="314.0" text="Répartition par Local" textFill="#2c3e50">
+         <font><Font name="System Bold" size="17.0"/></font>
+      </Label>
+
+      <!-- Table stylisée -->
+      <TableView fx:id="tableview" layoutX="68.0" layoutY="420.0" prefHeight="251.0" prefWidth="774.0"
+                 style="-fx-background-radius: 8; -fx-border-radius: 8; -fx-background-color: white;">
+         <columns>
+            <TableColumn fx:id="localColumn" prefWidth="248.0" text="Local" />
+            <TableColumn fx:id="emplacementColumn" prefWidth="274.0" text="Emplacement" />
+            <TableColumn fx:id="quantiteColumn" prefWidth="249.0" text="Quantité" />
+         </columns>
+      </TableView>
+   </children>
+</AnchorPane>

@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane focusTraversable="true" maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="300.0" prefWidth="600.0" style="-fx-background-color: #f9f9f9;" xmlns="http://javafx.com/javafx/23.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.isimm.stock.controller.nouveaulocalcontroller">
+   <children>
+      <Label alignment="TOP_CENTER" layoutX="198.0" layoutY="24.0" prefHeight="32.0" prefWidth="204.0" text="Nouveau Local" textFill="#4a148c">
+         <font>
+            <Font name="Segoe UI Semibold" size="21.0" />
+         </font>
+      </Label>
+      <ImageView fitHeight="48.0" fitWidth="46.0" layoutX="111.0" layoutY="9.0" pickOnBounds="true" preserveRatio="true">
+         <image>
+            <Image url="@../images/local.png" />
+         </image>
+      </ImageView>
+
+      <!-- Labels -->
+      <Label layoutX="30.0" layoutY="70.0" text="Nom du local:" textFill="#1976d2">
+         <font><Font name="Segoe UI Semibold" size="13.0"/></font>
+      </Label>
+      <Label layoutX="30.0" layoutY="117.0" text="Emplacement:" textFill="#1976d2">
+         <font><Font name="Segoe UI Semibold" size="13.0"/></font>
+      </Label>
+
+      <!-- Text Fields -->
+      <TextField fx:id="nom" layoutX="161.0" layoutY="77.0" prefHeight="28.0" prefWidth="392.0" />
+      <TextField fx:id="emp" layoutX="161.0" layoutY="124.0" prefHeight="28.0" prefWidth="392.0" />
+
+      <!-- Buttons -->
+      <Button fx:id="btajouter" layoutX="415.0" layoutY="207.0" mnemonicParsing="false" onAction="#ajouterLocal" prefHeight="32.0" prefWidth="150.0"
+              style="-fx-background-color: #e3f2fd; -fx-background-radius: 8; -fx-border-color: #42a5f5; -fx-border-radius: 8;" text="Ajouter" textFill="#42a5f5">
+         <font>
+            <Font name="Segoe UI Semibold" size="12.0" />
+         </font>
+      </Button>
+
+      <Button fx:id="btannuler" layoutX="227.0" layoutY="207.0" mnemonicParsing="false" onMouseClicked="#annuler" prefHeight="32.0" prefWidth="150.0"
+              style="-fx-background-color: #fce4ec; -fx-background-radius: 8; -fx-border-color: #ec407a; -fx-border-radius: 8;" text="Annuler" textFill="#ec407a">
+         <font>
+            <Font name="Segoe UI Semibold" size="12.0" />
+         </font>
+      </Button>
+   </children>
+</AnchorPane>

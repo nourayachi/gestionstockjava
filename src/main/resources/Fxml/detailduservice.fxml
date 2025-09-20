@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane prefHeight="400.0" prefWidth="750.0" style="-fx-background-color: linear-gradient(to bottom right, #e0f7fa, #ffe6f0);" xmlns="http://javafx.com/javafx/23.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.isimm.stock.controller.detailservicecontroller">
+
+   <children>
+
+      <!-- Titre avec icône -->
+      <ImageView fitHeight="40.0" fitWidth="40.0" layoutX="220.0" layoutY="14.0" pickOnBounds="true" preserveRatio="true">
+         <image>
+            <Image url="@../images/chercher.png" />
+         </image>
+      </ImageView>
+      <Label layoutX="270.0" layoutY="14.0" prefHeight="40.0" prefWidth="300.0" text="Détail du Service" textFill="#2c3e50">
+         <font>
+            <Font name="Tahoma Bold" size="22.0" />
+         </font>
+      </Label>
+
+      <!-- Labels fixes -->
+      <Label layoutX="40.0" layoutY="80.0" text="Nom :" textFill="#2c3e50">
+         <font><Font name="System Bold" size="14.0" /></font>
+      </Label>
+      <Label layoutX="40.0" layoutY="120.0" text="Type :" textFill="#2c3e50">
+         <font><Font name="System Bold" size="14.0" /></font>
+      </Label>
+      <Label layoutX="40.0" layoutY="160.0" text="Responsable :" textFill="#2c3e50">
+         <font><Font name="System Bold" size="14.0" /></font>
+      </Label>
+      <Label layoutX="40.0" layoutY="200.0" text="Téléphone :" textFill="#2c3e50">
+         <font><Font name="System Bold" size="14.0" /></font>
+      </Label>
+      <Label layoutX="40.0" layoutY="240.0" text="Email :" textFill="#2c3e50">
+         <font><Font name="System Bold" size="14.0" /></font>
+      </Label>
+
+      <!-- Labels dynamiques -->
+      <Label fx:id="nomLabel" layoutX="180.0" layoutY="80.0" prefWidth="500.0" textFill="#34495e"/>
+      <Label fx:id="typeLabel" layoutX="180.0" layoutY="120.0" prefWidth="500.0" textFill="#34495e"/>
+      <Label fx:id="responsableLabel" layoutX="180.0" layoutY="160.0" prefWidth="500.0" textFill="#34495e"/>
+      <Label fx:id="telephoneLabel" layoutX="180.0" layoutY="200.0" prefWidth="500.0" textFill="#34495e"/>
+      <Label fx:id="emailLabel" layoutX="180.0" layoutY="240.0" prefWidth="500.0" textFill="#34495e"/>
+
+      <!-- Boutons stylisés -->
+      <Button fx:id="btannuler" layoutX="90.0" layoutY="310.0" onAction="#annuler" prefWidth="150.0"
+              style="-fx-background-color: #95a5a6; -fx-background-radius: 6; -fx-text-fill: white; -fx-font-weight: bold;" text="Annuler">
+         <font><Font name="System Bold" size="13.0"/></font>
+      </Button>
+      <Button fx:id="bteffacer" layoutX="300.0" layoutY="310.0" onAction="#effacer" prefWidth="150.0"
+              style="-fx-background-color: #e74c3c; -fx-background-radius: 6; -fx-text-fill: white; -fx-font-weight: bold;" text="Effacer">
+         <font><Font name="System Bold" size="13.0"/></font>
+      </Button>
+      <Button fx:id="btmodifier" layoutX="510.0" layoutY="310.0" onAction="#modifier" prefWidth="150.0"
+              style="-fx-background-color: #4a90e2; -fx-background-radius: 6; -fx-text-fill: white; -fx-font-weight: bold;" text="Modifier">
+         <font><Font name="System Bold" size="13.0"/></font>
+      </Button>
+
+   </children>
+</AnchorPane>

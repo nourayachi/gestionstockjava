@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.ComboBox?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Font?>
+<AnchorPane prefHeight="220.0" prefWidth="420.0" style="-fx-background-color: linear-gradient(to bottom right, #e0f7fa, #ffe6f0);" xmlns="http://javafx.com/javafx/23.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.isimm.stock.controller.affecterarticlelocalcontroller">
+
+    <Label layoutX="52.0" layoutY="65.0" text="Local :" textFill="#2c3e50">
+        <font>
+            <Font name="System Bold" size="14.0" />
+        </font>
+    </Label>
+
+    <ComboBox fx:id="localComboBox" layoutX="120.0" layoutY="61.0" prefWidth="240.0" promptText="Choisir un local"
+              style="-fx-background-radius: 6; -fx-border-color: #dfe6e9; -fx-border-radius: 6;" />
+
+    <Label layoutX="40.0" layoutY="105.0" text="Quantité :" textFill="#2c3e50">
+        <font>
+            <Font name="System Bold" size="14.0" />
+        </font>
+    </Label>
+
+    <TextField fx:id="quantiteField" layoutX="120.0" layoutY="101.0" prefWidth="240.0"
+               style="-fx-background-radius: 6; -fx-border-color: #dfe6e9; -fx-border-radius: 6;" />
+
+    <Button layoutX="165.0" layoutY="155.0" onAction="#affecter" prefHeight="35.0" prefWidth="90.0"
+            style="-fx-background-color: #4a90e2; -fx-background-radius: 6; -fx-text-fill: white; -fx-font-weight: bold; -fx-effect: dropshadow(three-pass-box, rgba(0,0,0,0.1), 5, 0.0, 0, 1);" text="Affecter">
+        <font>
+            <Font name="System Bold" size="13.0" />
+        </font>
+    </Button>
+
+    <Label layoutX="115.0" layoutY="20.0" prefHeight="18.0" prefWidth="250.0" text="Affectation d'un local" textFill="#2c3e50">
+        <font>
+            <Font name="System Bold" size="20.0" />
+        </font>
+    </Label>
+
+    <ImageView fitHeight="38.0" fitWidth="38.0" layoutX="60.0" layoutY="14.0" pickOnBounds="true" preserveRatio="true">
+        <image>
+            <Image url="@../images/local.png" />
+        </image>
+    </ImageView>
+</AnchorPane>

@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.image.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane prefHeight="700.0" prefWidth="900.0"
+            style="-fx-background-color: linear-gradient(to bottom right, #e8f0fe, #fbe4f0);"
+            xmlns="http://javafx.com/javafx/23.0.1"
+            xmlns:fx="http://javafx.com/fxml/1"
+            fx:controller="com.isimm.stock.controller.gestiondeslocauxcontroller">
+
+   <children>
+
+      <!-- Titre -->
+      <Label layoutX="270.0" layoutY="34.0" prefHeight="46.0" prefWidth="378.0"
+             text="Gestion des Locaux" textFill="#6c63ff" alignment="CENTER">
+         <font>
+            <Font name="Segoe UI Bold" size="30.0" />
+         </font>
+      </Label>
+      <ImageView fitHeight="50.0" fitWidth="50.0" layoutX="220.0" layoutY="34.0" pickOnBounds="true" preserveRatio="true">
+         <image>
+            <Image url="@../images/localisation.png" />
+         </image>
+      </ImageView>
+
+      <!-- Recherche -->
+      <TextField fx:id="rechercheField" layoutX="34.0" layoutY="96.0"
+                 prefHeight="36.0" prefWidth="357.0" promptText="Rechercher..."
+                 style="-fx-background-radius: 10; -fx-border-color: #d1d1e0; -fx-border-radius: 10;" />
+      <ImageView fx:id="rech" fitHeight="26.0" fitWidth="26.0" layoutX="400.0" layoutY="99.0"
+                 onMouseClicked="#rech" pickOnBounds="true" preserveRatio="true">
+         <image>
+            <Image url="@../images/recherche.png" />
+         </image>
+      </ImageView>
+
+      <!-- Liste des Locaux -->
+      <Label layoutX="30.0" layoutY="152.0" prefHeight="32.0" prefWidth="246.0" text="Liste des locaux:">
+         <font>
+            <Font name="Segoe UI Semibold" size="20.0" />
+         </font>
+      </Label>
+
+      <!-- Table des locaux -->
+      <TableView fx:id="locauxTable" layoutX="34.0" layoutY="199.0"
+                 prefHeight="462.0" prefWidth="670.0"
+                 style="-fx-background-radius: 10; -fx-border-radius: 10; -fx-background-color: #ffffff;">
+         <columns>
+            <TableColumn fx:id="idLocalColumn" prefWidth="190.0" text="ID Local" />
+            <TableColumn fx:id="nomLocalColumn" prefWidth="200.0" text="Nom" />
+            <TableColumn fx:id="emplacementColumn" prefWidth="235.0" text="Emplacement" />
+         </columns>
+      </TableView>
+
+      <!-- Boutons -->
+      <Button fx:id="ajout" layoutX="731.0" layoutY="259.0"
+              prefHeight="32.0" prefWidth="154.0" onMouseClicked="#ajout"
+              text="Ajouter un local"
+              style="-fx-background-color: #e6f4ea; -fx-background-radius: 10; -fx-text-fill: #4caf50;">
+         <font>
+            <Font name="Segoe UI Semibold" size="14.0" />
+         </font>
+      </Button>
+
+      <Button fx:id="retour" layoutX="731.0" layoutY="308.0"
+              prefHeight="32.0" prefWidth="154.0" onMouseClicked="#retour"
+              text="Retour"
+              style="-fx-background-color: #e3f2fd; -fx-background-radius: 10; -fx-text-fill: #2196f3;">
+         <font>
+            <Font name="Segoe UI Semibold" size="14.0" />
+         </font>
+      </Button>
+
+   </children>
+</AnchorPane>
